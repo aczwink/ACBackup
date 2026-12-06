@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of ACBackup.
  *
@@ -34,10 +34,10 @@ public:
 	UniquePointer<InputStream> OpenFileForReading(const Path &path, bool verify) const override;
 	Optional<FileInfo> QueryFileInfo(const Path &path) const override;
 
-	//TODO: NOT IMPLEMENTED
+	//FIXME: NOT IMPLEMENTED
 	SpaceInfo QuerySpace() const override;
 	Optional<Path> ReadLinkTarget(const Path &path) const override;
-	//TODO: NOT IMPLEMENTED
+	//FIXME: NOT IMPLEMENTED
 
 private:
 	//Members

@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of ACBackup.
  *
@@ -70,7 +70,7 @@ public:
 	}
 
 
-	//TODO: NOT IMPLEMENTED
+	//FIXME: NOT IMPLEMENTED
 	UniquePointer<DirectoryEnumerator> EnumerateChildren(const Path &path) const override;
 	Optional<FileInfo> QueryFileInfo(const Path &path) const override;
 	Optional<Path> ReadLinkTarget(const Path &path) const override;
@@ -79,7 +79,7 @@ public:
 	UniquePointer<OutputStream> OpenFileForWriting(const Path &path) override;
 	void RemoveDirectory(const Path &path) override;
 	void ChangePermissions(const Path &path, const Permissions &newPermissions) override;
-	//TODO: NOT IMPLEMENTED
+	//FIXME: NOT IMPLEMENTED
 
 private:
 	//Members

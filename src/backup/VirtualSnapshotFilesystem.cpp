@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2020-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2020-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of ACBackup.
  *
@@ -110,7 +110,7 @@ Optional<FileInfo> VirtualSnapshotFilesystem::QueryFileInfo(const Path &path) co
 }
 
 
-//TODO: NOT IMPLEMENTED
+//FIXME: NOT IMPLEMENTED
 SpaceInfo VirtualSnapshotFilesystem::QuerySpace() const
 {
 	NOT_IMPLEMENTED_ERROR; //implement me
@@ -119,7 +119,7 @@ SpaceInfo VirtualSnapshotFilesystem::QuerySpace() const
 
 Optional<Path> VirtualSnapshotFilesystem::ReadLinkTarget(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Optional<Path>();
 }
-//TODO: NOT IMPLEMENTED
+//FIXME: NOT IMPLEMENTED

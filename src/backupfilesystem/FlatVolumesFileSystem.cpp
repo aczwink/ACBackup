@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2019-2021 Amir Czwink (amir130@hotmail.de)
+ * Copyright (c) 2019-2026 Amir Czwink (amir130@hotmail.de)
  *
  * This file is part of ACBackup.
  *
@@ -313,48 +313,48 @@ SeekableInputStream &FlatVolumesFileSystem::LockVolumeStream(uint64 volumeNumber
 	return *volume.file;
 }
 
-//TODO: NOT IMPLEMENTED
+//FIXME: NOT IMPLEMENTED
 UniquePointer<DirectoryEnumerator> FlatVolumesFileSystem::EnumerateChildren(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return UniquePointer<DirectoryEnumerator>();
 }
 
 Optional<FileInfo> FlatVolumesFileSystem::QueryFileInfo(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Optional<FileInfo>();
 }
 
 Optional<Path> FlatVolumesFileSystem::ReadLinkTarget(const Path &path) const
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return Optional<Path>();
 }
 
 Optional<Errors::CreateDirectoryError> FlatVolumesFileSystem::CreateDirectory(const Path &path, const Permissions *permissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void FlatVolumesFileSystem::DeleteFile(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 UniquePointer<OutputStream> FlatVolumesFileSystem::OpenFileForWriting(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 	return UniquePointer<OutputStream>();
 }
 
 void FlatVolumesFileSystem::RemoveDirectory(const Path &path)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
 
 void FlatVolumesFileSystem::ChangePermissions(const Path &path, const Permissions &newPermissions)
 {
-	NOT_IMPLEMENTED_ERROR; //TODO: implement me
+	NOT_IMPLEMENTED_ERROR; //FIXME: implement me
 }
-//TODO: NOT IMPLEMENTED
+//FIXME: NOT IMPLEMENTED
